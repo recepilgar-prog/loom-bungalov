@@ -1,4 +1,4 @@
 Contact: mailto:sapancaloombungalov@gmail.com
-Expires: 2027-12-23T07:34:30Z
+Expires: 2027-12-23T07:52:57Z
 Preferred-Languages: tr, en
 Canonical: https://recepilgar-prog.github.io/loom-bungalov/.well-known/security.txt
