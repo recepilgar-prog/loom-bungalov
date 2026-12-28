@@ -50,7 +50,7 @@ $$('[data-ev-sec]').forEach(a=>a.addEventListener('click',()=>{const i=$(`.rez [
 /* mobilde takvim ekrandayken sabit WhatsApp düğmesi günleri örtmesin; takvimin kendi WhatsApp düğmesi var */
 /* ---- yukarı çık: ilk ekran geçilince belirir, form doldurulurken gizlenir ---- */
 {const b=$('.yuk'),h=$('.hal',b),kok=document.documentElement,kis=v=>Math.min(1,Math.max(0,v));let yaziyor=false,cikis=0,bekle=0;
- const ciz=()=>{bekle=0;h.style.strokeDashoffset=1-kis(scrollY/Math.max(1,kok.scrollHeight-innerHeight));b.classList.toggle('gor',!yaziyor&&scrollY>innerHeight*.8)},iste=()=>{bekle||=requestAnimationFrame(ciz)};
+ const ciz=()=>{bekle=0;h.style.strokeDashoffset=102*(1-kis(scrollY/Math.max(1,kok.scrollHeight-innerHeight)));b.classList.toggle('gor',!yaziyor&&scrollY>innerHeight*.8)},iste=()=>{bekle||=requestAnimationFrame(ciz)};
  const bit=()=>{cancelAnimationFrame(cikis);cikis=0;kok.style.scrollBehavior='';b.classList.remove('uc')};
  b.addEventListener('click',()=>{if(cikis)return;const y0=scrollY,t0=performance.now(),S=AZ?1:750;b.classList.add('uc');kok.style.scrollBehavior='auto';const git=t=>{const k=kis((t-t0)/S),e=k<.5?4*k**3:1-(2-2*k)**3/2;scrollTo(0,y0*(1-e));if(k<1)cikis=requestAnimationFrame(git);else bit()};cikis=requestAnimationFrame(git)});
  for(const o of ['wheel','touchstart'])addEventListener(o,()=>{if(cikis)bit()},{passive:true});addEventListener('scroll',iste,{passive:true});addEventListener('resize',iste);
